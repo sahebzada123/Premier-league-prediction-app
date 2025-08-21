@@ -1,0 +1,10 @@
+PremierLeaguePredictionApp/
+├── app/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/com/example/predictionapp/... (all Kotlin files)
+│   │   │   ├── res/... (layouts, strings, colors)
+│   │   │   └── AndroidManifest.xml
+│   └── build.gradle
+├── build.gradle
+└── settings.gradle
